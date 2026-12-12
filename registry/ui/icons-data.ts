@@ -984,6 +984,11 @@ export const iconsData: Array<{
     "tags": ["arm","muscle","strong","working out","athletic","toned","muscular","forelimb","curled"]
   },
   {
+    "name": "big-wave",
+    "categories": ["weather","nature"],
+    "tags": ["tsunami","water","sea","ocean","surf","swell","tide","coast","flood","disaster","hazard"]
+  },
+  {
     "name": "binary",
     "categories": ["text","development"],
     "tags": ["$group:digit","code","digits","computer","zero","one","boolean"]
@@ -5077,6 +5082,11 @@ export const iconsData: Array<{
     "name": "house-cog",
     "categories": ["buildings","home"],
     "tags": ["$extends:house","$group:cog","property","automation"]
+  },
+  {
+    "name": "house-crack-ground",
+    "categories": ["buildings","nature"],
+    "tags": ["$extends:house","earthquake","quake","seismic","tremor","disaster","hazard","damage","fracture","insurance"]
   },
   {
     "name": "house-heart",
@@ -10557,6 +10567,11 @@ export const iconsData: Array<{
     "name": "voicemail",
     "categories": ["devices","communication"],
     "tags": ["phone","cassette","tape","reel","recording","audio"]
+  },
+  {
+    "name": "volcano",
+    "categories": ["nature","weather","travel"],
+    "tags": ["eruption","lava","magma","ash","crater","mountain","geology","disaster","hazard","nature"]
   },
   {
     "name": "volleyball",
