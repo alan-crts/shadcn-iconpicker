@@ -2304,6 +2304,11 @@ export const iconsData: Array<{
     "tags": ["calculate","math","÷","/"]
   },
   {
+    "name": "circle-dollar-sign-off",
+    "categories": ["$extends:circle-dollar-sign"],
+    "tags": ["$extends:circle-dollar-sign","$group:off","remove","exit","symbol","zero","record","shape","wallet","frozen","withdrawal","limit","premium","free","no cost"]
+  },
+  {
     "name": "circle-dollar-sign",
     "categories": ["finance"],
     "tags": ["$group:currency","marketing"]
@@ -2569,6 +2574,11 @@ export const iconsData: Array<{
     "tags": ["$group:off","diameter","zero","Ø","nothing","null","void","no","stop","error","incorrect","mistake","wrong","failure","divide","division","or"]
   },
   {
+    "name": "circle-small-off",
+    "categories": ["shapes","development"],
+    "tags": ["$extends:circle-small","$group:off","dot","point","node","breakpoint","toggle","mute","diameter"]
+  },
+  {
     "name": "circle-small",
     "categories": ["$extends:circle"],
     "tags": ["shape","bullet","gender","genderless"]
@@ -2607,6 +2617,11 @@ export const iconsData: Array<{
     "name": "circle",
     "categories": ["shapes"],
     "tags": ["off","zero","record","shape"]
+  },
+  {
+    "name": "circles-small",
+    "categories": ["shapes","development"],
+    "tags": ["shape","coins","cash","money","bullet","dot","point","node","breakpoint","collection","composition","tokens","merge","group","overlap","intersection","venn","diagram","multiple"]
   },
   {
     "name": "circuit-board",
@@ -3534,6 +3549,11 @@ export const iconsData: Array<{
     "tags": ["food","chicken","meat"]
   },
   {
+    "name": "duck",
+    "categories": ["animals","development"],
+    "tags": ["waterfowl","quack","feather","swan","mallard","duvet","nature","ducky","rubber duck","wildlife","animal","bird","fowl","avian"]
+  },
+  {
     "name": "dumbbell",
     "categories": ["navigation","sports"],
     "tags": ["barbell","weight","workout","gym"]
@@ -4189,6 +4209,11 @@ export const iconsData: Array<{
     "tags": ["$extends:folder","folder","bookmark","file","mark","storage","archive","project","favorite","favourite","save","read later"]
   },
   {
+    "name": "folder-box",
+    "categories": ["$extends:folder","design","development"],
+    "tags": ["$extends:folder","cube","3d","model","asset","object","package","archive","isometric","cad","blueprint"]
+  },
+  {
     "name": "folder-check",
     "categories": ["$extends:folder"],
     "tags": ["$extends:folder","$group:check"]
@@ -4797,6 +4822,11 @@ export const iconsData: Array<{
     "name": "hamburger",
     "categories": ["food-beverage"],
     "tags": ["burger","cheeseburger","meat","beef","patty","bun","fast food","junk food","takeaway","takeout","snack","dish","restaurant","lunch","meal","savory","savoury","cookery","cooking","grilled","barbecue","barbeque","bbq","lettuce","tomato","relish","pickles","onions","ketchup","mustard","mayonnaise"]
+  },
+  {
+    "name": "hammer-ball-peen",
+    "categories": ["tools"],
+    "tags": ["hammer","mallet","bumping","bodywork","auto","repair","machinist","metalwork"]
   },
   {
     "name": "hammer",
@@ -8289,6 +8319,11 @@ export const iconsData: Array<{
     "tags": ["ledge","rack","storage","inventory","furniture","sill","shelves","shelf","organize","display","store","arrange","unit","cabinet","fixture","retail","warehouse"]
   },
   {
+    "name": "shield-arrow-right-enter",
+    "categories": ["security","connectivity","account"],
+    "tags": ["$group:shield","$group:enter","private endpoint","private link","secure access","zero trust","inbound","firewall","sign in"]
+  },
+  {
     "name": "shield-ban",
     "categories": ["account","security","development","gaming"],
     "tags": ["$extends:shield","$group:off","unshielded","insecure","unsecured","unsafe","unprotected","unguarded","unarmored","unarmoured","defenseless","defenceless","undefended","stopped","intercepted","interception","saved","thwarted","unprevented","detected","scanned","found","exploit","vulnerability","vulnerable","weakness","infection","infected","compromised","data leak","audited","unverified","uncertified","error","attacked","damaged","injured","hit","expired","eliminated"]
@@ -9679,6 +9714,11 @@ export const iconsData: Array<{
     "tags": ["$extends:table","cut","break","divide","separate","segment"]
   },
   {
+    "name": "table-dictionary",
+    "categories": ["$extends:table","development"],
+    "tags": ["$extends:table","lookup","key-value","vocabulary","taxonomy","glossary","lexicon","mapping"]
+  },
+  {
     "name": "table-of-contents",
     "categories": ["text"],
     "tags": ["$group:text","toc","outline","navigation","document structure","index","overview","sections","chapters","content","documentation","manual","knowledge base","faq"]
@@ -10179,6 +10219,11 @@ export const iconsData: Array<{
     "tags": ["prize","sports","winner","achievement","award","champion","celebration","victory","competition","tournament","leaderboard","ranking","success","reward","cup","first","gold","result"]
   },
   {
+    "name": "trowel",
+    "categories": ["tools"],
+    "tags": ["masonry","mortar","bricklaying","builder","construction","tool","hand tool","bricklayer","brick","cement","plaster","plastering","pointing","concrete"]
+  },
+  {
     "name": "truck-electric",
     "categories": ["$extends:truck"],
     "tags": ["$extends:truck","electric"]
@@ -10339,6 +10384,11 @@ export const iconsData: Array<{
     "tags": ["$extends:user","$group:plus","follow","subscribe","invite","invitation"]
   },
   {
+    "name": "user-question-mark",
+    "categories": ["$extends:user"],
+    "tags": ["$extends:user","$group:question-mark","anonymous","unverified","verification"]
+  },
+  {
     "name": "user-round-arrow-left",
     "categories": ["$extends:user-round","people"],
     "tags": ["$extends:user-round","$group:direction-left","assign","move","give","setup","self","me","myself","avatar","incoming","recipient","assignee","inbound"]
@@ -10387,6 +10437,11 @@ export const iconsData: Array<{
     "name": "user-round-plus",
     "categories": ["$extends:user-round"],
     "tags": ["$extends:user-round","$group:plus","follow","subscribe","invite","invitation"]
+  },
+  {
+    "name": "user-round-question-mark",
+    "categories": ["$extends:user-question-mark"],
+    "tags": ["$extends:user-question-mark"]
   },
   {
     "name": "user-round-search",
@@ -10637,6 +10692,11 @@ export const iconsData: Array<{
     "name": "wand",
     "categories": ["design","gaming","cursors","photography"],
     "tags": ["$group:sparkles","wizard","magician","selection"]
+  },
+  {
+    "name": "wardrobe",
+    "categories": ["home","shopping"],
+    "tags": ["armoire","bedroom","cabinet","closet","clothes","clothing","apparel","cupboard","dresser","drawer","shelves","furniture","storage"]
   },
   {
     "name": "warehouse-waves",
