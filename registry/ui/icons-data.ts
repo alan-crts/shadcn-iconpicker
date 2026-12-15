@@ -2814,6 +2814,11 @@ export const iconsData: Array<{
     "tags": ["$extends:clock","$group:plus"]
   },
   {
+    "name": "clock-x",
+    "categories": ["$extends:clock"],
+    "tags": ["$extends:clock","$group:x","expire","expired","expiry","expiration","timeout","timed out","invalid","session","reservation"]
+  },
+  {
     "name": "clock",
     "categories": ["time"],
     "tags": ["$group:clock","alarm"]
@@ -5527,6 +5532,11 @@ export const iconsData: Array<{
     "name": "leafy-green",
     "categories": ["food-beverage","sustainability"],
     "tags": ["salad","lettuce","vegetable","chard","cabbage","bok choy"]
+  },
+  {
+    "name": "leather",
+    "categories": ["shopping","design","gaming"],
+    "tags": ["animal hide","rawhide","suede","tanning","tannery","material","fabric","upholstery","crafting","offcut","repair","restoration","conditioning","armor","armour"]
   },
   {
     "name": "lectern",
