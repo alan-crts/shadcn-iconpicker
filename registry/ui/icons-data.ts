@@ -3599,6 +3599,11 @@ export const iconsData: Array<{
     "tags": ["lunar","solar","crescent moon","sun","earth","day","night","planet","space","mode","dark","light","toggle","switch","color","css","styles","display","accessibility","contrast","brightness","blend","shade"]
   },
   {
+    "name": "egg-crack",
+    "categories": ["food-beverage","animals"],
+    "tags": ["$extends:egg","life","chick","poultry","oval","break","fragile","damaged","broken","cooking","recipe","baking","farm","surprise","reveal","reward"]
+  },
+  {
     "name": "egg-fried",
     "categories": ["food-beverage"],
     "tags": ["food","breakfast"]
