@@ -684,6 +684,11 @@ export const iconsData: Array<{
     "tags": ["$extends:badge","$group:minus"]
   },
   {
+    "name": "badge-off",
+    "categories": ["$extends:badge"],
+    "tags": ["$extends:badge","$group:off","unverified","revoked","removed"]
+  },
+  {
     "name": "badge-percent",
     "categories": ["finance","shopping","math"],
     "tags": ["$extends:badge","$group:percent","sell","selling","promotion","promo"]
@@ -1569,9 +1574,24 @@ export const iconsData: Array<{
     "tags": ["$extends:calendar","$group:cog","events"]
   },
   {
+    "name": "calendar-day-first",
+    "categories": ["$extends:calendar"],
+    "tags": ["$extends:calendar","start","beginning","week","weekday","monday","sunday","schedule","range","period"]
+  },
+  {
+    "name": "calendar-day-last",
+    "categories": ["$extends:calendar"],
+    "tags": ["$extends:calendar","end","final","week","weekday","saturday","sunday","deadline","schedule","range","period","last day","month end","billing cycle"]
+  },
+  {
     "name": "calendar-days",
     "categories": ["$extends:calendar"],
     "tags": ["$extends:calendar","week","weekly"]
+  },
+  {
+    "name": "calendar-dot",
+    "categories": ["$extends:calendar","notifications"],
+    "tags": ["$extends:calendar","$group:dot","reminder","upcoming","appointment","invitation","schedule","agenda"]
   },
   {
     "name": "calendar-fold",
@@ -1729,9 +1749,19 @@ export const iconsData: Array<{
     "tags": ["$extends:car"]
   },
   {
+    "name": "car-plug",
+    "categories": ["$extends:car"],
+    "tags": ["$extends:car","electric","ev","hybrid","charging","charge","charger","cable","connector","power","electricity","energy"]
+  },
+  {
     "name": "car-taxi-front",
     "categories": ["$extends:car"],
     "tags": ["$extends:car","cab"]
+  },
+  {
+    "name": "car-zap",
+    "categories": ["$extends:car"],
+    "tags": ["$extends:car","electric","ev","hybrid","charging","charge","battery","power","electricity","energy","sustainability"]
   },
   {
     "name": "car",
@@ -9799,6 +9829,11 @@ export const iconsData: Array<{
     "tags": ["medicine","medication","drug","prescription","pills","pharmacy"]
   },
   {
+    "name": "tag-cog",
+    "categories": ["$extends:tag"],
+    "tags": ["$extends:tag","$group:cog","pricing","taxonomy","automation"]
+  },
+  {
     "name": "tag-plus",
     "categories": ["$extends:tag"],
     "tags": ["$extends:tag","$group:plus"]
@@ -10382,6 +10417,11 @@ export const iconsData: Array<{
     "name": "user-check",
     "categories": ["$extends:user"],
     "tags": ["$extends:user","$group:check","followed","subscribed"]
+  },
+  {
+    "name": "user-clock",
+    "categories": ["$extends:user-round-clock"],
+    "tags": ["$extends:user-round-clock"]
   },
   {
     "name": "user-cog",
