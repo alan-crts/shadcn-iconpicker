@@ -3906,12 +3906,12 @@ export const iconsData: Array<{
   {
     "name": "file-code-corner",
     "categories": ["$extends:file-code"],
-    "tags": ["$extends:file-code","$extends:code"]
+    "tags": ["$extends:file-code"]
   },
   {
     "name": "file-code",
     "categories": ["$extends:file","development"],
-    "tags": ["$extends:file","$group:code","script","gist","html","xml","property list","plist"]
+    "tags": ["$extends:file","$group:code","script","gist","html","xml","property list","plist","source"]
   },
   {
     "name": "file-cog",
@@ -3961,7 +3961,7 @@ export const iconsData: Array<{
   {
     "name": "file-input",
     "categories": ["$extends:file"],
-    "tags": ["$extends:file"]
+    "tags": ["$extends:file","$group:enter"]
   },
   {
     "name": "file-key",
@@ -3991,12 +3991,12 @@ export const iconsData: Array<{
   {
     "name": "file-output",
     "categories": ["$extends:file"],
-    "tags": ["$extends:file"]
+    "tags": ["$extends:file","$group:exit"]
   },
   {
     "name": "file-pen-line",
     "categories": ["$extends:file-pen"],
-    "tags": ["$extends:file-pen","$group:pen"]
+    "tags": ["$extends:file-pen"]
   },
   {
     "name": "file-pen",
@@ -4005,7 +4005,7 @@ export const iconsData: Array<{
   },
   {
     "name": "file-play",
-    "categories": ["$extends:file"],
+    "categories": ["$extends:file","multimedia"],
     "tags": ["$extends:file","$group:play","movie","video","film"]
   },
   {
@@ -4031,7 +4031,7 @@ export const iconsData: Array<{
   {
     "name": "file-search-corner",
     "categories": ["$extends:file-search"],
-    "tags": ["$extends:file-search","$group:search"]
+    "tags": ["$extends:file-search"]
   },
   {
     "name": "file-search",
@@ -4046,7 +4046,7 @@ export const iconsData: Array<{
   {
     "name": "file-sliders",
     "categories": ["$extends:file","development"],
-    "tags": ["$extends:file","$extends:sliders-horizontal","cogged","gear","mechanical","machinery","configuration","preferences","system","admin","edit","executable"]
+    "tags": ["$extends:file","$extends:sliders-horizontal","configuration","preferences","system","admin","edit"]
   },
   {
     "name": "file-spreadsheet",
@@ -4111,7 +4111,7 @@ export const iconsData: Array<{
   {
     "name": "file-x-corner",
     "categories": ["$extends:file-x"],
-    "tags": ["$extends:file-x","$group:x"]
+    "tags": ["$extends:file-x"]
   },
   {
     "name": "file-x",
