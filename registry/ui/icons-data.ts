@@ -3841,7 +3841,7 @@ export const iconsData: Array<{
   {
     "name": "file-archive",
     "categories": ["$extends:file"],
-    "tags": ["$extends:file","zip","package","archive"]
+    "tags": ["$extends:file","$group:archive"]
   },
   {
     "name": "file-axis-3d",
@@ -4241,7 +4241,7 @@ export const iconsData: Array<{
   {
     "name": "folder-archive",
     "categories": ["$extends:folder"],
-    "tags": ["$extends:folder","archive","zip","package"]
+    "tags": ["$extends:folder","$group:archive"]
   },
   {
     "name": "folder-bookmark",
@@ -4306,7 +4306,7 @@ export const iconsData: Array<{
   {
     "name": "folder-input",
     "categories": ["$extends:folder"],
-    "tags": ["$extends:folder","import","export"]
+    "tags": ["$extends:folder","$group:enter"]
   },
   {
     "name": "folder-kanban",
@@ -4334,6 +4334,11 @@ export const iconsData: Array<{
     "tags": ["$extends:folder","network","ftp","sftp","file transfer","file transfer protocol","shared folder","file sharing","network drive","network storage","remote","server","nas","smb","nfs"]
   },
   {
+    "name": "folder-off",
+    "categories": ["$extends:folder"],
+    "tags": ["$extends:folder","$group:off","exclude","ignore","ungrouped","unassigned","unfiled"]
+  },
+  {
     "name": "folder-open-dot",
     "categories": ["$extends:folder-open","development"],
     "tags": ["$extends:folder-open","$group:dot","root","project","pinned"]
@@ -4346,7 +4351,7 @@ export const iconsData: Array<{
   {
     "name": "folder-output",
     "categories": ["$extends:folder"],
-    "tags": ["$extends:folder","import","export"]
+    "tags": ["$extends:folder","$group:exit"]
   },
   {
     "name": "folder-pen",
@@ -6031,12 +6036,12 @@ export const iconsData: Array<{
   {
     "name": "log-in",
     "categories": ["arrows","account"],
-    "tags": ["sign in","arrow","enter","auth"]
+    "tags": ["sign in","sign-in","signin","login","arrow","enter","auth","authentication","authenticate","credentials"]
   },
   {
     "name": "log-out",
     "categories": ["arrows","account"],
-    "tags": ["sign out","arrow","exit","auth","quit"]
+    "tags": ["sign out","sign-out","signout","logout","arrow","exit","auth","quit"]
   },
   {
     "name": "logs",
@@ -6060,12 +6065,12 @@ export const iconsData: Array<{
   },
   {
     "name": "mail-badge",
-    "categories": ["mail","communication","security"],
+    "categories": ["$extends:mail","communication","security"],
     "tags": ["$extends:mail","certified","registered","seal","stamp","verified","envelope","rosette","signed","official","delivery"]
   },
   {
     "name": "mail-check",
-    "categories": ["mail"],
+    "categories": ["$extends:mail"],
     "tags": ["$extends:mail","$group:check","subscribe","delivered","read"]
   },
   {
@@ -6080,47 +6085,47 @@ export const iconsData: Array<{
   },
   {
     "name": "mail-exclamation-point",
-    "categories": ["mail","notifications"],
+    "categories": ["$extends:mail","notifications"],
     "tags": ["$extends:mail","$group:exclamation-mark","delivery error"]
   },
   {
     "name": "mail-minus",
-    "categories": ["mail"],
+    "categories": ["$extends:mail"],
     "tags": ["$extends:mail","$group:minus"]
   },
   {
     "name": "mail-open",
-    "categories": ["mail"],
+    "categories": ["$extends:mail"],
     "tags": ["$extends:mail","read"]
   },
   {
     "name": "mail-pen",
-    "categories": ["mail"],
+    "categories": ["$extends:mail"],
     "tags": ["$extends:mail","$group:pen","reply"]
   },
   {
     "name": "mail-plus",
-    "categories": ["mail"],
+    "categories": ["$extends:mail"],
     "tags": ["$extends:mail","$group:plus","compose","invite","invitation"]
   },
   {
     "name": "mail-question-mark",
-    "categories": ["mail"],
+    "categories": ["$extends:mail"],
     "tags": ["$extends:mail","$group:question-mark","delivery","undelivered"]
   },
   {
     "name": "mail-search",
-    "categories": ["mail"],
+    "categories": ["$extends:mail"],
     "tags": ["$extends:mail","$group:search"]
   },
   {
     "name": "mail-send",
-    "categories": ["mail","communication"],
+    "categories": ["$extends:mail","communication"],
     "tags": ["$extends:mail","send","resend","retry","invite","invitation","outgoing","outbox","submit","delivery","dispatch"]
   },
   {
     "name": "mail-x",
-    "categories": ["mail"],
+    "categories": ["$extends:mail"],
     "tags": ["$extends:mail","$group:x"]
   },
   {
@@ -7370,43 +7375,43 @@ export const iconsData: Array<{
   },
   {
     "name": "phone-call",
-    "categories": ["connectivity","devices","communication"],
+    "categories": ["$extends:phone"],
     "tags": ["ring"]
   },
   {
     "name": "phone-forwarded",
-    "categories": ["connectivity","devices","communication"],
+    "categories": ["$extends:phone"],
     "tags": ["$extends:phone"]
   },
   {
     "name": "phone-incoming",
-    "categories": ["connectivity","devices","communication"],
+    "categories": ["$extends:phone"],
     "tags": ["$extends:phone"]
   },
   {
     "name": "phone-log",
     "categories": ["$extends:phone"],
-    "tags": ["$extends:phone","telephone","communication","mobile","device","contact","history","data","information"]
+    "tags": ["$extends:phone","communication","mobile","device","contact","history","data","information"]
   },
   {
     "name": "phone-missed",
-    "categories": ["connectivity","devices","communication"],
+    "categories": ["$extends:phone"],
     "tags": ["$extends:phone"]
   },
   {
     "name": "phone-off",
-    "categories": ["connectivity","devices","communication"],
+    "categories": ["$extends:phone"],
     "tags": ["$extends:phone","$group:off","mute"]
   },
   {
     "name": "phone-outgoing",
-    "categories": ["connectivity","devices","communication"],
+    "categories": ["$extends:phone"],
     "tags": ["$extends:phone"]
   },
   {
     "name": "phone",
     "categories": ["connectivity","devices","communication"],
-    "tags": ["call"]
+    "tags": ["call","telephone"]
   },
   {
     "name": "pi",
@@ -8395,12 +8400,12 @@ export const iconsData: Array<{
   },
   {
     "name": "shield-ban",
-    "categories": ["account","security","development","gaming"],
+    "categories": ["$extends:shield"],
     "tags": ["$extends:shield","$group:off","unshielded","insecure","unsecured","unsafe","unprotected","unguarded","unarmored","unarmoured","defenseless","defenceless","undefended","stopped","intercepted","interception","saved","thwarted","unprevented","detected","scanned","found","exploit","vulnerability","vulnerable","weakness","infection","infected","compromised","data leak","audited","unverified","uncertified","error","attacked","damaged","injured","hit","expired","eliminated"]
   },
   {
     "name": "shield-check",
-    "categories": ["account","security","development","gaming"],
+    "categories": ["$extends:shield"],
     "tags": ["$extends:shield","$group:check","secured","guarded","defended","blocked","prevented","active","activated","scanned","found","audited","certification","certified","tested","passed","qualified","cleared","cleaned","disinfected","uninfected","checked","insurance","guarantee","warranty"]
   },
   {
@@ -8415,7 +8420,7 @@ export const iconsData: Array<{
   },
   {
     "name": "shield-ellipsis",
-    "categories": ["account","security","development","gaming"],
+    "categories": ["$extends:shield"],
     "tags": ["$extends:shield","securing","protecting","guarding","armoring","armouring","defending","blocking","preventing","detecting","scanning","finding","auditing","verifying","upgrading","loader","loading","throbber","progress","dots","more","etc","...","…"]
   },
   {
@@ -8425,7 +8430,7 @@ export const iconsData: Array<{
   },
   {
     "name": "shield-half",
-    "categories": ["account","security","development","gaming"],
+    "categories": ["$extends:shield"],
     "tags": ["$extends:shield","logo","sigil","flag","team","faction","fraternity","university","college","academy","school","education","uniform","ranking"]
   },
   {
@@ -8445,12 +8450,12 @@ export const iconsData: Array<{
   },
   {
     "name": "shield-minus",
-    "categories": ["account","security","development","gaming"],
+    "categories": ["$extends:shield"],
     "tags": ["$extends:shield","$group:minus","unshield","unsecure","unguard","unblock","clean","disinfect","patch","fix","stop","relax","weakened","damaged","hit","unarm","disable","deactivate","decommission","downgraded","minimum"]
   },
   {
     "name": "shield-off",
-    "categories": ["account","security","development","gaming"],
+    "categories": ["$extends:shield"],
     "tags": ["$extends:shield","$group:off","unshielded","insecure","unsecured","unsafe","unprotected","unguarded","unarmored","unarmoured","defenseless","defenceless","undefended","interception","unprevented","undetected","exploit","vulnerability","vulnerable","weakness","infected","infection","compromised","data leak","unaudited","unverified","error","damaged","injured","hit","expired","eliminated"]
   },
   {
@@ -8460,7 +8465,7 @@ export const iconsData: Array<{
   },
   {
     "name": "shield-question-mark",
-    "categories": ["account","security","development","gaming"],
+    "categories": ["$extends:shield"],
     "tags": ["$extends:shield","$group:question-mark","unshielded","insecure","unsecured","unsafe","unprotected","unguarded","unarmored","unarmoured","defenseless","defenceless","undefended","unprevented","undetected","exploit","vulnerability","vulnerable","weakness","infection","compromised","data leak","unverified","uncertified","inactive"]
   },
   {
@@ -8470,7 +8475,7 @@ export const iconsData: Array<{
   },
   {
     "name": "shield-x",
-    "categories": ["account","security","development","gaming"],
+    "categories": ["$extends:shield"],
     "tags": ["$extends:shield","$group:x","unshielded","insecure","unsecured","unsafe","unprotected","unguarded","unarmored","unarmoured","defenseless","defenceless","undefended","blocked","stopped","intercepted","interception","saved","thwarted","prevented","detected","scanned","found","exploit","vulnerability","vulnerable","weakness","infection","infected","compromised","data leak","audited","unverified","inactive","wrong","false","attacked","damaged","injured","hit","dead","deceased","expired","eliminated","exterminated"]
   },
   {
@@ -8667,6 +8672,11 @@ export const iconsData: Array<{
     "name": "smartphone-charging",
     "categories": ["$extends:smartphone"],
     "tags": ["$extends:smartphone","power"]
+  },
+  {
+    "name": "smartphone-music",
+    "categories": ["$extends:smartphone","multimedia","communication"],
+    "tags": ["$extends:smartphone","music","audio","sound","track","song","player","playback","streaming","media","playlist","ringtone","melody","audio player","listening","music app"]
   },
   {
     "name": "smartphone-nfc",
@@ -9979,6 +9989,11 @@ export const iconsData: Array<{
     "tags": ["$group:letter","$group:text","drop cap","format","letter","font size"]
   },
   {
+    "name": "text-margins",
+    "categories": ["text","layout"],
+    "tags": ["text","margins","margin","column","width","bounds","gutter","indent","paragraph","measure","readable","typography","guides","layout"]
+  },
+  {
     "name": "text-pen",
     "categories": ["text","development"],
     "tags": ["$group:pen","$group:text","quick","autosave","prompt","scratch","authoring"]
@@ -10229,6 +10244,11 @@ export const iconsData: Array<{
     "tags": ["$extends:trash","$group:minus","$group:off","trash","prevent","locked","protected"]
   },
   {
+    "name": "trash-rotate-ccw",
+    "categories": ["$extends:trash"],
+    "tags": ["$extends:trash","restore","undelete","recover","retrieve","undo"]
+  },
+  {
     "name": "trash",
     "categories": ["files","mail"],
     "tags": ["$group:minus","empty","deletion","cleanup","junk","garbage","bin","waste","recycle","discard","rubbish"]
@@ -10475,8 +10495,8 @@ export const iconsData: Array<{
   },
   {
     "name": "user-round-check",
-    "categories": ["$extends:user-round"],
-    "tags": ["$extends:user-round","$group:check","followed","subscribed"]
+    "categories": ["$extends:user-check"],
+    "tags": ["$extends:user-check"]
   },
   {
     "name": "user-round-clock",
@@ -10485,38 +10505,38 @@ export const iconsData: Array<{
   },
   {
     "name": "user-round-cog",
-    "categories": ["$extends:user-round"],
-    "tags": ["$extends:user-round","$group:cog"]
+    "categories": ["$extends:user-cog"],
+    "tags": ["$extends:user-cog"]
   },
   {
     "name": "user-round-exclamation-point",
-    "categories": ["$extends:user-round"],
-    "tags": ["$extends:user-round","$extends:user-exclamation-point"]
+    "categories": ["$extends:user-exclamation-point"],
+    "tags": ["$extends:user-exclamation-point"]
   },
   {
     "name": "user-round-group",
-    "categories": ["$extends:user-round","people","social"],
-    "tags": ["$extends:user-round","group","team","community","membership","collaboration","organization","directory","staff","family","ancestry","ancestors","lineage","parents"]
+    "categories": ["$extends:user-group"],
+    "tags": ["$extends:user-group"]
   },
   {
     "name": "user-round-key",
-    "categories": ["$extends:user-round","security"],
-    "tags": ["$extends:user-round","$group:key","login","roles","permissions"]
+    "categories": ["$extends:user-key"],
+    "tags": ["$extends:user-key"]
   },
   {
     "name": "user-round-minus",
-    "categories": ["$extends:user-round"],
-    "tags": ["$extends:user-round","$group:minus","unfollow","unsubscribe"]
+    "categories": ["$extends:user-minus"],
+    "tags": ["$extends:user-minus"]
   },
   {
     "name": "user-round-pen",
-    "categories": ["$extends:user-round"],
-    "tags": ["$extends:user-round","$group:pen"]
+    "categories": ["$extends:user-pen"],
+    "tags": ["$extends:user-pen"]
   },
   {
     "name": "user-round-plus",
-    "categories": ["$extends:user-round"],
-    "tags": ["$extends:user-round","$group:plus","follow","subscribe","invite","invitation"]
+    "categories": ["$extends:user-plus"],
+    "tags": ["$extends:user-plus"]
   },
   {
     "name": "user-round-question-mark",
@@ -10525,18 +10545,18 @@ export const iconsData: Array<{
   },
   {
     "name": "user-round-search",
-    "categories": ["$extends:user-round","social"],
-    "tags": ["$extends:user-round","$group:search"]
+    "categories": ["$extends:user-search"],
+    "tags": ["$extends:user-search"]
   },
   {
     "name": "user-round-shield",
-    "categories": ["account","security"],
-    "tags": ["security","protection","admin","guard","privacy","account","role","permissions","profile","identity","trusted"]
+    "categories": ["$extends:user-shield"],
+    "tags": ["$extends:user-shield"]
   },
   {
     "name": "user-round-star",
-    "categories": ["$extends:user-round"],
-    "tags": ["$extends:user-round","$group:star","admin","avatar","moderator","verified","badge","champion"]
+    "categories": ["$extends:user-star"],
+    "tags": ["$extends:user-star"]
   },
   {
     "name": "user-round-stethoscope",
@@ -10545,8 +10565,8 @@ export const iconsData: Array<{
   },
   {
     "name": "user-round-x",
-    "categories": ["$extends:user-round"],
-    "tags": ["$extends:user-round","$group:x","unfollow","unsubscribe"]
+    "categories": ["$extends:user-x"],
+    "tags": ["$extends:user-x"]
   },
   {
     "name": "user-round",
@@ -10561,12 +10581,12 @@ export const iconsData: Array<{
   {
     "name": "user-shield",
     "categories": ["$extends:user","security","people"],
-    "tags": ["$extends:user","$group:shield","permissions","role"]
+    "tags": ["$extends:user","$group:shield","permissions","role","admin","trusted"]
   },
   {
     "name": "user-star",
     "categories": ["$extends:user"],
-    "tags": ["$extends:user","$group:star","admin"]
+    "tags": ["$extends:user","$group:star","admin","moderator","verified","badge","champion","avatar"]
   },
   {
     "name": "user-x",
@@ -10584,9 +10604,19 @@ export const iconsData: Array<{
     "tags": ["$extends:users","collaboration","team","communication","cooperative","workspace","peer-to-peer","p2p","shared","delegation","handoff","coauthor"]
   },
   {
+    "name": "users-plus",
+    "categories": ["$extends:users"],
+    "tags": ["$extends:users","$group:plus","follow","subscribe","invite","invitation","team"]
+  },
+  {
     "name": "users-round-collaboration",
-    "categories": ["$extends:users-round","social"],
-    "tags": ["$extends:users-round","collaboration","team","communication","cooperative","workspace","peer-to-peer","p2p","shared","delegation","handoff","coauthor"]
+    "categories": ["$extends:users-collaboration"],
+    "tags": ["$extends:users-collaboration"]
+  },
+  {
+    "name": "users-round-plus",
+    "categories": ["$extends:users-plus"],
+    "tags": ["$extends:users-plus"]
   },
   {
     "name": "users-round",
@@ -10596,7 +10626,7 @@ export const iconsData: Array<{
   {
     "name": "users",
     "categories": ["account","people"],
-    "tags": ["$group:user","group"]
+    "tags": ["$group:user","group","members","membership","community","audience","collection"]
   },
   {
     "name": "utensils-crossed",
