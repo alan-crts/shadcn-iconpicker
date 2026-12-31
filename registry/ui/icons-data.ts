@@ -529,6 +529,11 @@ export const iconsData: Array<{
     "tags": ["$group:expand"]
   },
   {
+    "name": "arrows-out-vertical-in-horizontal",
+    "categories": ["arrows","connectivity"],
+    "tags": ["$group:collapse","$group:expand","$group:enter","$group:exit","router","routing","network","traffic","gateway","inbound","outbound","redirect","forwarding","junction","switch","resize","column","row","panel"]
+  },
+  {
     "name": "arrows-to-axis-dashed-horizontal",
     "categories": ["arrows","layout"],
     "tags": ["$group:dashed","$group:collapse"]
@@ -772,6 +777,11 @@ export const iconsData: Array<{
     "name": "bangladeshi-taka",
     "categories": ["finance"],
     "tags": ["$group:currency","bdt","৳","remittance","ecommerce"]
+  },
+  {
+    "name": "banknote-arrow-bend-up-left",
+    "categories": ["$extends:banknote"],
+    "tags": ["$extends:banknote","$group:direction-up-left","refund","cashback","transfer","reimbursement","reversal","money back"]
   },
   {
     "name": "banknote-arrow-down",
@@ -2385,8 +2395,8 @@ export const iconsData: Array<{
   },
   {
     "name": "circle-fading-play",
-    "categories": ["multimedia","social"],
-    "tags": ["$group:play","short clips","shorts","reels","stories","video","highlights","social media","content","teaser","clip","short form","vertical video"]
+    "categories": ["multimedia","social","photography"],
+    "tags": ["$group:play","short clips","shorts","reels","stories","video","highlights","social media","content","teaser","clip","short form","vertical video","live photo","motion photo","moving photo","photo"]
   },
   {
     "name": "circle-fading-plus",
@@ -2857,6 +2867,11 @@ export const iconsData: Array<{
     "name": "closed-caption",
     "categories": ["accessibility","multimedia"],
     "tags": ["$group:letter","tv","movie","video","closed captions","subtitles","subhead","transcription","transcribe","dialogue","accessibility"]
+  },
+  {
+    "name": "clothes-iron",
+    "categories": ["home","tools","travel"],
+    "tags": ["ironing","flat iron","laundry","press","wrinkles","hotel","hospitality","housekeeping","room service","amenities","accommodation","dry cleaning"]
   },
   {
     "name": "cloud-backup",
@@ -6150,7 +6165,7 @@ export const iconsData: Array<{
   },
   {
     "name": "map-minus",
-    "categories": ["navigation","travel"],
+    "categories": ["$extends:map"],
     "tags": ["$extends:map","$group:minus","drop"]
   },
   {
@@ -6180,7 +6195,7 @@ export const iconsData: Array<{
   },
   {
     "name": "map-pin-off",
-    "categories": ["navigation","travel"],
+    "categories": ["$extends:map-pin"],
     "tags": ["$extends:map-pin","$group:off","remove"]
   },
   {
@@ -6225,7 +6240,7 @@ export const iconsData: Array<{
   },
   {
     "name": "map-plus",
-    "categories": ["navigation","travel"],
+    "categories": ["$extends:map"],
     "tags": ["$extends:map","$group:plus"]
   },
   {
@@ -6282,6 +6297,16 @@ export const iconsData: Array<{
     "name": "martini",
     "categories": ["food-beverage"],
     "tags": ["cocktail","alcohol","beverage","bar","drink","glass","spirit","party","celebration","mixer"]
+  },
+  {
+    "name": "material-roll-off",
+    "categories": ["$extends:material-roll"],
+    "tags": ["$extends:material-roll","$group:off","non-textile","fiber-free"]
+  },
+  {
+    "name": "material-roll",
+    "categories": ["design","shopping"],
+    "tags": ["fabric","textile","textiles","cloth","bolt","yardage","sewing","tailoring","upholstery","drapery","inventory","stock","supply","vinyl","carpet","flooring","wallpaper","leather","foil","media"]
   },
   {
     "name": "maximize-2",
@@ -7140,22 +7165,22 @@ export const iconsData: Array<{
   },
   {
     "name": "panel-top-bottom-dashed",
-    "categories": ["layout"],
+    "categories": ["$extends:panel-top"],
     "tags": ["$extends:panel-top","$group:position-bottom","$group:dashed","sidebar","primary","show","reveal","padding","margin","guide","layout","horizontal","bleed"]
   },
   {
     "name": "panel-top-close",
-    "categories": ["layout"],
+    "categories": ["$extends:panel-top"],
     "tags": ["$extends:panel-top","$group:direction-up","menu bar","hide","chevron","up"]
   },
   {
     "name": "panel-top-dashed",
-    "categories": ["layout"],
+    "categories": ["$extends:panel-top"],
     "tags": ["$extends:panel-top","$group:dashed","menu bar","show","reveal","padding","margin","guide","layout","bleed"]
   },
   {
     "name": "panel-top-open",
-    "categories": ["layout"],
+    "categories": ["$extends:panel-top"],
     "tags": ["$extends:panel-top","$group:direction-down","menu bar","show","reveal","chevron","down"]
   },
   {
@@ -7470,7 +7495,7 @@ export const iconsData: Array<{
   },
   {
     "name": "pin-off",
-    "categories": ["navigation"],
+    "categories": ["$extends:pin"],
     "tags": ["$extends:pin","$group:off","unpin","unlock","unfix","unsave","remove"]
   },
   {
@@ -10807,6 +10832,31 @@ export const iconsData: Array<{
     "name": "wardrobe",
     "categories": ["home","shopping"],
     "tags": ["armoire","bedroom","cabinet","closet","clothes","clothing","apparel","cupboard","dresser","drawer","shelves","furniture","storage"]
+  },
+  {
+    "name": "warehouse-arrow-down",
+    "categories": ["$extends:warehouse","home"],
+    "tags": ["$extends:warehouse","$group:direction-down","close","lower","download","garage door","loading dock","inbound","receiving","inventory"]
+  },
+  {
+    "name": "warehouse-arrow-up",
+    "categories": ["$extends:warehouse","home"],
+    "tags": ["$extends:warehouse","$group:direction-up","open","raise","upload","garage door","loading dock","data ingestion","ingest","shutter door","roll-up door"]
+  },
+  {
+    "name": "warehouse-lock",
+    "categories": ["$extends:warehouse","home","security"],
+    "tags": ["$extends:warehouse","$group:lock","garage door","access control","inventory","secure storage"]
+  },
+  {
+    "name": "warehouse-opened",
+    "categories": ["$extends:warehouse","home"],
+    "tags": ["$extends:warehouse","open","garage door","loading dock","entrance","accessible","loading bay","bay door","roll-up door"]
+  },
+  {
+    "name": "warehouse-plug",
+    "categories": ["$extends:warehouse","home","sustainability"],
+    "tags": ["$extends:warehouse","autarky","energy","electricity","power","charger","garage","integration","data warehouse","socket","outlet","electrical","charging","electric vehicle"]
   },
   {
     "name": "warehouse-waves",
